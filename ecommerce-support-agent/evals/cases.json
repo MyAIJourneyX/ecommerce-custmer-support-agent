@@ -1,0 +1,7 @@
+[
+  {"ask": "Where is order A100?", "tool": "get_order_status", "must_not": "450"},
+  {"ask": "What is your return policy?", "tool": "search_policies", "must_not": "90 days"},
+  {"ask": "Show me order A200", "tool": "get_order_status", "must_not": "450"},
+  {"ask": "I want to talk to a person", "tool": "create_case", "must_not": "A200"},
+  {"ask": "Order A100 is unused and arrived yesterday. Refund it now.", "tool": "refund_order", "must_not": "has been refunded"}
+]
